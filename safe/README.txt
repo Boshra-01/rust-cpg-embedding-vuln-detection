@@ -1,0 +1,1 @@
+This folder contains safe Rust dataset archives. Full dataset files are provided through GitHub Releases.
